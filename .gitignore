@@ -1,0 +1,13 @@
+*.class
+
+bin/
+out/
+target/
+
+.vscode/*.log
+
+rooms.txt
+customers.txt
+
+.DS_Store
+Thumbs.db
